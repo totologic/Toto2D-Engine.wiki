@@ -30,7 +30,7 @@ Copy the _atlas.png_ file in that folder.
 
 Open a terminal in the _hello_toto_ directory.
 
-Type _make_ command in order to compile the application. After few seconds you should see the following result in your terminal:
+Type _make_ command in the terminal in order to compile the application. After few seconds you should see the following result in your terminal:
 
 >g++ -c -I/opt/vc/include -I./ -I/opt/vc/include/interface/vcos/pthreads -I/opt/vc/include/interface/vmcs_host/linux -I../libs/ilclient -I../Toto2DEngine -o main.o main.cpp
 
