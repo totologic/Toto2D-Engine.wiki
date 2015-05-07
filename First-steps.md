@@ -13,14 +13,14 @@ We assume you have Raspbian installed on your Raspberry PI. It important to noti
 
 Knowing that, you just need to copy the Toto2DEngine source folder at the following destination on your Raspberry PI:
 
-    _/opt/vc/src/hello_pi/Toto2DEngine_
+    /opt/vc/src/hello_pi/Toto2DEngine
 
 
 ### Hello (World) Toto
 
 Create a new _hello_world_ directory at the following destination on your Raspberry PI:
 
-    _/opt/vc/src/hello_pi/hello_toto_
+    /opt/vc/src/hello_pi/hello_toto
 
 Copy the _Makefile_ file in that folder.
 
@@ -38,4 +38,4 @@ Type _make_ command in order to compile the application. After few seconds you s
 
 A new executable _main_ is then available in your directory.
 
-Finally, execute the program by typing _./main_
+Finally, execute it by typing _./main_
