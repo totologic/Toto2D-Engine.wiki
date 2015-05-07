@@ -22,7 +22,7 @@ Create a new directory _HelloWorld _at the following destination on your Raspber
 
 _/opt/vc/src/hello_pi/HelloWorld_
 
-Copy the _Makefile _in that folder.
+Copy the _Makefile_ in that folder.
 
 Create a new _main.cpp_ file. Include the following:
 
