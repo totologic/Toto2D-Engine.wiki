@@ -1,4 +1,4 @@
-### On dependencies
+### Preliminary
 
 Currently Toto2DEngine is in alpha version. The main drawback of that version is a naughty dependency to [GLM](http://glm.g-truc.net/), which is included in the sources to make things easier. The next version will fix that.
 
