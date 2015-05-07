@@ -26,7 +26,7 @@ Copy the _Makefile_ file in that folder.
 
 Copy the _main.cpp_ file in that folder.
 
-Copy the _hello_atlas.png_ file in that folder.
+Copy the _atlas.png_ file in that folder.
 
 Open a terminal in the _hello_toto_ directory.
 
