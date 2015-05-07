@@ -1,1 +1,1 @@
-Welcome to the Toto2D-Engine wiki!
+Toto2DEngine is a convenient C++ API to program 2D hardware accelerated graphics on the Raspberry PI.
