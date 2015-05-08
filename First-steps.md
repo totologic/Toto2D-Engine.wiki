@@ -11,7 +11,7 @@ Toto2DEngine is not either dedicated to image loading. But because you will need
 
 We assume you have Raspbian installed on your Raspberry PI. It important to notice because Raspbian is shipped with a bundle of pre-installed libraries being essential to the Raspberry programmation.
 
-Knowing that, you just need to copy the Toto2DEngine source folder at the following destination on your Raspberry PI:
+Knowing that, you just need to copy the _Toto2DEngine_ source folder at the following destination on your Raspberry PI:
 
     /opt/vc/src/hello_pi/Toto2DEngine
 
