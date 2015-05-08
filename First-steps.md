@@ -18,7 +18,7 @@ Knowing that, you just need to copy the _Toto2DEngine_ source folder at the foll
 
 ### Hello (World) Toto
 
-Create a new _hello_world_ directory at the following destination on your Raspberry PI:
+Create a new _hello_toto_ directory at the following destination on your Raspberry PI:
 
     /opt/vc/src/hello_pi/hello_toto
 
